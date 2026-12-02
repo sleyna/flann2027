@@ -219,6 +219,7 @@ h3,
 .hero img {
   justify-self: center;
   width: min(100%, 360px);
+  clip-path: circle(48.5%);
 }
 
 .page-title {
